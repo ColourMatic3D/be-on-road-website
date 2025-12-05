@@ -1,0 +1,126 @@
+/* Reset & basic styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #f0f6fc;
+    background-color: #0d1117;
+}
+
+a {
+    color: #3b659e;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Header */
+header {
+    background-color: #010409;
+    padding: 10px 0;
+}
+
+.header-container {
+    display: flex;
+    justify-content: center; /* center logo */
+    align-items: center;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.logo {
+    height: 60px; /* slightly larger for visibility */
+    width: auto;
+}
+
+/* Sections */
+.section {
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Card style */
+.card {
+    background-color: #0d1117;
+    padding: 30px 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    text-align: center;
+    border: 1px solid #3d444d;
+    margin-bottom: 30px; /* spacing between cards */
+}
+
+h2 {
+    margin-bottom: 15px;
+}
+
+/* QR code */
+.qr-code {
+    max-width: 150px;
+    height: auto;
+    margin: 15px 0;
+    border: 2px solid #3d444d;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+/* Button */
+.btn {
+    display: inline-block;
+    margin-top: 10px;
+    background-color: #3b659e;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 12px;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #2e4f7b;
+}
+
+/* Google Maps */
+.map-container iframe {
+    border-radius: 10px;
+    width: 100%;
+    height: 300px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #24292f;
+    color: white;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .header-container {
+        flex-direction: column;
+    }
+
+    .card {
+        padding: 20px 15px;
+    }
+
+    .qr-code {
+        max-width: 120px;
+    }
+
+    .btn {
+        padding: 8px 16px;
+    }
+}
